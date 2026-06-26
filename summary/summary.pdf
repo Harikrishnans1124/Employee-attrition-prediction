@@ -1,0 +1,13 @@
+# Employee Attrition Analysis Summary
+
+## Employee Attrition Prediction using Machine Learning
+
+The aim of this project was to identify employees who are more likely to leave the company and understand the main factors influencing employee attrition. The analysis was performed using the IBM HR Analytics Employee Attrition dataset.
+
+From the analysis, I found that employees who work overtime have the highest chance of leaving the company. Frequent business travel also increases the risk of employee attrition. Certain job roles, such as Laboratory Technician and Sales Representative, showed a higher likelihood of employees leaving the organization. In addition, single employees and employees with fewer years of work experience were found to have a higher risk of attrition.
+
+Three machine learning models were developed and compared. Although one model achieved slightly higher accuracy, Logistic Regression was selected as the best model because it identified more employees who were actually at risk of leaving. This makes it more useful for supporting HR decisions.
+
+Based on these findings, the company should focus on reducing excessive overtime, improving work-life balance, and providing better support for employees in high-risk job roles. Regular employee feedback sessions and career development opportunities can also help improve employee retention.
+
+Overall, this project shows that data analysis can help HR identify employees who may be at risk of leaving and take preventive actions before attrition occurs. These insights can support better workforce planning, reduce employee turnover, and improve overall employee satisfaction.

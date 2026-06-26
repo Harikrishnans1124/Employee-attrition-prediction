@@ -1,0 +1,11 @@
+Feature,Importance
+OverTime_Yes,1.626168572095106
+BusinessTravel_Travel_Frequently,1.5969643098073694
+JobRole_Laboratory Technician,1.571637300973436
+JobRole_Sales Representative,1.2642935711948546
+JobRole_Research Director,1.1120539908787646
+EducationField_Other,1.020278928609932
+BusinessTravel_Travel_Rarely,0.9037215065009846
+MaritalStatus_Single,0.864502419106603
+JobRole_Human Resources,0.6709908646036031
+TotalWorkingYears,0.6124803022557159
